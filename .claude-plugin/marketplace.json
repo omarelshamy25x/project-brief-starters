@@ -1,0 +1,14 @@
+{
+  "name": "project-brief-starters",
+  "description": "Templates and a linter for the brief you give an agent about a codebase.",
+  "owner": {
+    "name": "Omar Elshamy"
+  },
+  "plugins": [
+    {
+      "name": "project-brief-starters",
+      "source": "./plugins/project-brief-starters",
+      "description": "Five project-type brief templates and a linter that catches the placeholders, the empty rules and the too-long file before an agent reads it."
+    }
+  ]
+}

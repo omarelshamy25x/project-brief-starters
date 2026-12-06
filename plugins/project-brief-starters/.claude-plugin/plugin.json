@@ -1,0 +1,9 @@
+{
+  "name": "project-brief-starters",
+  "version": "0.1.0",
+  "description": "Write or review the brief an agent reads before working in a codebase: templates per project type, and a linter for the mistakes that make a brief harmful.",
+  "author": {
+    "name": "Omar Elshamy"
+  },
+  "keywords": ["claude-md", "brief", "templates", "onboarding", "linter"]
+}
